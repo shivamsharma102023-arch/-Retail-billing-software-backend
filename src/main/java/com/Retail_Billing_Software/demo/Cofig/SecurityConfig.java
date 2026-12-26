@@ -52,7 +52,8 @@ public class SecurityConfig {
                 cfg.setAllowCredentials(true);
                 cfg.setAllowedOrigins(
                         Arrays.asList(
-                                "http://localhost:5173"
+                                "http://localhost:5173",
+                                "https://retail-billing-software-zeta.vercel.app"
                         )
                 );
              cfg.setAllowedMethods(Collections.singletonList("*"));
